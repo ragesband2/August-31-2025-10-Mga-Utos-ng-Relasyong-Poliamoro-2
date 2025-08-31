@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Utos ng Relasyong Poliamoro</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            padding: 20px;
+            background-color: #e6f7ff;
+            margin: 0;
+            font-size: 28px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th {
+            background-color: #ffe6cc;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+            color: #d35400;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        tr:hover td {
+            background-color: #fffde7;
+        }
+        
+        .rule-number {
+            font-weight: bold;
+            color: #c0392b;
+            font-size: 18px;
+        }
+        
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 5px #ffeb3b; }
+            to { box-shadow: 0 0 20px #ff5722, 0 0 30px #ff9800; }
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+        
+        img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: filter 0.5s ease;
+            cursor: pointer;
+        }
+        
+        .color-change {
+            filter: hue-rotate(180deg) saturate(2);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌟 10 Mga Utos ng Relasyong Poliamoro 🌟</h1>
+        
+        <table id="rulesTable">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Utos</th>
+                    <th>Aksyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-rule="1">
+                    <td class="rule-number">1</td>
+                    <td>Huwag makipagtalik sa dating monogamo.</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/dating1/60/60.jpg" alt="Dating"></div></td>
+                </tr>
+                <tr data-rule="2">
+                    <td class="rule-number">2</td>
+                    <td>Huwag gawing tanga ang pakikipagtalik para sa dating bigamo...</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/bigamo/60/60.jpg" alt="Bigamo"></div></td>
+                </tr>
+                <tr data-rule="3">
+                    <td class="rule-number">3</td>
+                    <td>Ang gusto ng ikatlong partido ay iwan ang dating para walang inggit...</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/thirdparty/60/60.jpg" alt="Ikatlo"></div></td>
+                </tr>
+                <tr data-rule="4">
+                    <td class="rule-number">4</td>
+                    <td>Walang inggit kapag may natitirang 'putahe' (leftovers).</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/leftovers/60/60.jpg" alt="Leftovers"></div></td>
+                </tr>
+                <tr data-rule="5">
+                    <td class="rule-number">5</td>
+                    <td>Ayoko sa babae na taken na adulterya; iwan, let go, pass.</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/adultery/60/60.jpg" alt="Adultery"></div></td>
+                </tr>
+                <tr data-rule="6">
+                    <td class="rule-number">6</td>
+                    <td>Hit natin age 30 para sa 100 relasyon nyan.</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/age30/60/60.jpg" alt="Age 30"></div></td>
+                </tr>
+                <tr data-rule="7">
+                    <td class="rule-number">7</td>
+                    <td>Age 40, 1,000 na mga relasyon.</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/age40/60/60.jpg" alt="Age 40"></div></td>
+                </tr>
+                <tr data-rule="8">
+                    <td class="rule-number">8</td>
+                    <td>Age 50, 1 milyon jowa lahat imbitado sa concubinage party.</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/age50/60/60.jpg" alt="Age 50"></div></td>
+                </tr>
+                <tr data-rule="9">
+                    <td class="rule-number">9</td>
+                    <td>Huwag ka puro 1-to-1 diretso; impyerno ang isang pag-ibig...</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/onetoone/60/60.jpg" alt="One to One"></div></td>
+                </tr>
+                <tr data-rule="10">
+                    <td class="rule-number">10</td>
+                    <td>Habambuhay mambabae ang goal ng move on: maraming isda lahat sila...</td>
+                    <td><div class="image-container"><img src="https://picsum.photos/seed/moveon/60/60.jpg" alt="Move On"></div></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="footer">
+            <p>*Satirikal na pagtatalakay lamang. Huwag ituring na seriyosong gabay sa poliamorya.*</p>
+        </div>
+    </div>
+
+    <script>
+        // Voice synthesis setup
+        const synth = window.speechSynthesis;
+        const voices = [];
+        
+        // Preload voices
+        function loadVoices() {
+            if (synth.onvoiceschanged !== undefined) {
+                synth.onvoiceschanged = () => {
+                    voices.push(...synth.getVoices());
+                };
+            } else {
+                voices.push(...synth.getVoices());
+            }
+        }
+        loadVoices();
+        
+        // Rule texts
+        const ruleTexts = [
+            "Unang utos: Huwag makipagtalik sa dating monogamo.",
+            "Pangalawang utos: Huwag gawing tanga ang pakikipagtalik para sa dating bigamo kapag iniwan na niya.",
+            "Ikatlong utos: Ang gusto ng ikatlong partido ay iwan ang dating para walang inggit dahil 'ako lang ang akin'.",
+            "Ikaapat na utos: Walang inggit kapag may natitirang 'putahe' o leftovers.",
+            "Ikalimang utos: Ayoko sa babae na taken na adulterya; iwan, let go, pass.",
+            "Iikaanim na utos: Hit natin age 30 para sa 100 relasyon nyan.",
+            "Ikapitong utos: Age 40, 1,000 na mga relasyon.",
+            "Ikawalong utos: Age 50, 1 milyon jowa lahat imbitado sa concubinage party.",
+            "Ika siyam na utos: Huwag ka puro 1-to-1 diretso; impyerno ang isang pag-ibig, isang tanga.",
+            "Ikasampung utos: Habambuhay mambabae ang goal ng move on: maraming isda lahat sila, mahal ko sila, sila rin reciprocate ng love."
+        ];
+        
+        // Add click events to table rows
+        document.querySelectorAll('#rulesTable tbody tr').forEach((row, index) => {
+            row.addEventListener('click', function() {
+                // Apply glow effect
+                this.classList.add('glow-effect');
+                
+                // Change image colors
+                const img = this.querySelector('img');
+                img.classList.toggle('color-change');
+                
+                // Speak the rule
+                speakRule(index + 1);
+                
+                // Remove glow after 2 seconds
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                }, 2000);
+            });
+        });
+        
+        // Function to speak rules
+        function speakRule(ruleNumber) {
+            const text = ruleTexts[ruleNumber - 1];
+            
+            // Create utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Set voice (try to find Filipino voice)
+            const filipinoVoice = voices.find(voice => 
+                voice.lang.includes('fil') || voice.name.toLowerCase().includes('filipino')
+            ) || voices[0]; // Fallback to first available voice
+            
+            utterance.voice = filipinoVoice;
+            utterance.rate = 0.9;
+            utterance.pitch = 1.1;
+            
+            // Speak
+            synth.speak(utterance);
+        }
+        
+        // Add hover effects for images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+            });
+            
+            img.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
